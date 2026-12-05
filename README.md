@@ -19,7 +19,7 @@ It comes with Langton's Ant rules by default, but you can customize them and exp
 
 # Preview
 
-![Fractal Generator Preview](Fractal.png)
+![Fractal Generator Preview](fractal.png)
 
 # Download
 
